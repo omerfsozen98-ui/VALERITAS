@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="vMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4c7a9"/>
+      <stop offset="50%" stop-color="#525866"/>
+      <stop offset="100%" stop-color="#c4a76e"/>
+    </linearGradient>
+    <linearGradient id="vWind" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#000000"/>
+  <path d="M116 126 L206 126 L256 296 L306 126 L396 126 L278 408 L234 408 Z" fill="url(#vMetal)" stroke="#e5d5b5" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M210 156 L256 292 L302 156" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+  <path d="M126 320 C190 388, 326 378, 392 278" fill="none" stroke="url(#vWind)" stroke-width="10" stroke-linecap="round"/>
+</svg>
